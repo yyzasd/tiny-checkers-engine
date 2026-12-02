@@ -135,8 +135,8 @@ while True:
    if t==1:st=(st[2],st[3],st[0],st[1])
    if g["game"]!=cg:cg=g["game"];TT.clear()
    ms=gen(st,t)
-   gl=24-g["game"];ml=gl*45+max(8,(110-g["plies"])//2)
-   LIM=min(35000,max(4000,(22000000-TOT)//max(1,ml)))
+   gl=24-g["game"];ml=gl*55+max(8,(110-g["plies"])//2)
+   LIM=min(40000,max(4000,(26000000-TOT)//max(1,ml)))
    p=best(st,t,ms,nc);TOT+=N
    mv="".join(F[Q(s)]+str((s>>2)+1) for s in p)
   except Exception:
